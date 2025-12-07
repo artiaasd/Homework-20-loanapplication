@@ -9,7 +9,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 
-test('verify page have all elements in place', async ({ page }) => {
+test('verify page have all elements in place ', async ({ page }) => {
     await expect(loan.amountField).toBeVisible();
     await expect(loan.amountSlider).toBeVisible();
     await expect(loan.periodField).toBeVisible();
