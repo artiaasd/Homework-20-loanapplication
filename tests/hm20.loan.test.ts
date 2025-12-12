@@ -9,7 +9,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 
-test('verify page have all elements in place', async ({ page }) => {
+test('verify page have all elements in place ', async ({ page }) => {
     await expect(loan.amountField).toBeVisible();
     await expect(loan.amountSlider).toBeVisible();
     await expect(loan.periodField).toBeVisible();
@@ -17,7 +17,7 @@ test('verify page have all elements in place', async ({ page }) => {
     await expect(loan.applyButton).toBeVisible();
 });
 
-test('verify apply for loan button scrolls back to the top', async ({ page }) => {
+test('verify and apply for loan button scrolls back to the top', async ({ page }) => {
     await loan.scrollToImage1()
     await expect(loan.amountField).toBeInViewport()
     await loan.scrollToImage2()
